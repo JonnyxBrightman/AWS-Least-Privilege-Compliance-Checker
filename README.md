@@ -6,6 +6,17 @@ This project automates least-privilege assessments of AWS Identity and Access Ma
 
 The project is mapped to SOC 2 CC6.3 and NIST SP 800-53 AC-6, AC-6(1), and AC-6(2).
 
+## My Contributions
+
+Beyond completing the original lab, I enhanced this project by:
+
+- Building a professional GitHub project structure
+- Creating comprehensive project documentation
+- Mapping findings to NIST SP 800-53 AC-6 and SOC 2 CC6.3
+- Sanitizing reports for safe public sharing
+- Adding workflow documentation and validation evidence
+- Demonstrating the full remediation lifecycle from detection to verification
+
 ## Objectives
 
 - Identify users and roles with excessive permissions
@@ -180,15 +191,16 @@ The analyzer was validated using four separate scenarios.
 
 ## Attribution
 
-This project was completed through the GRC Engineering Club AWS
-Least-Privilege Compliance Checker lab.
+This project was completed as part of the GRC Engineering Club AWS Least-Privilege Compliance Checker lab.
 
-The original lab materials and starter analyzer were provided by the
-GRC Engineering Club. My work included configuring AWS, creating a
-least-privilege analyzer identity, validating controlled IAM risk
-scenarios, remediating findings, sanitizing evidence, and documenting
-the results.
+The original analyzer and lab framework were provided by the GRC Engineering Club. I built upon the provided materials by:
 
-The community-provided source code is retained only in the private
-version of this repository and is not publicly redistributed without
-authorization.
+- Configuring and securing an AWS environment for testing
+- Creating and validating multiple IAM risk scenarios
+- Performing least-privilege compliance assessments
+- Remediating excessive permissions and verifying remediation
+- Producing sanitized JSON and CSV evidence suitable for portfolio use
+- Documenting the project with compliance mappings, workflow diagrams, screenshots, and technical explanations
+- Organizing the project into a GitHub portfolio with version control and documentation
+
+The work in this repository reflects my implementation, validation, remediation, and documentation of the lab while acknowledging the original training materials provided by the GRC Engineering Club.
