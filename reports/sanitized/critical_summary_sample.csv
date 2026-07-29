@@ -4,3 +4,4 @@ USER,grc-test-overprivileged,CRITICAL,95,1,1,Has administrative policy: Administ
 ROLE,AWSServiceRoleForResourceExplorer,LOW,0,1,0,,
 ROLE,AWSServiceRoleForSupport,LOW,0,1,0,,
 ROLE,AWSServiceRoleForTrustedAdvisor,LOW,0,1,0,,
+

@@ -177,3 +177,18 @@ The analyzer was validated using four separate scenarios.
 - SOC 2 Control Mapping
 - NIST 800-53 AC-6
 - Security Automation
+
+## Attribution
+
+This project was completed through the GRC Engineering Club AWS
+Least-Privilege Compliance Checker lab.
+
+The original lab materials and starter analyzer were provided by the
+GRC Engineering Club. My work included configuring AWS, creating a
+least-privilege analyzer identity, validating controlled IAM risk
+scenarios, remediating findings, sanitizing evidence, and documenting
+the results.
+
+The community-provided source code is retained only in the private
+version of this repository and is not publicly redistributed without
+authorization.

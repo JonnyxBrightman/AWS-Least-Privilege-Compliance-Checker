@@ -4,3 +4,4 @@ USER,grc-test-overprivileged,LOW,0,0,0,,
 ROLE,AWSServiceRoleForResourceExplorer,LOW,0,1,0,,
 ROLE,AWSServiceRoleForSupport,LOW,0,1,0,,
 ROLE,AWSServiceRoleForTrustedAdvisor,LOW,0,1,0,,
+
