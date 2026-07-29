@@ -1,0 +1,6 @@
+Type,Name,Risk Level,Risk Score,Attached Policies,Inline Policies,Key Findings,Recommendations
+USER,grc-privilege-analyzer,LOW,0,1,0,,
+USER,grc-test-overprivileged,CRITICAL,95,1,1,Has administrative policy: AdministratorAccess; Contains wildcard permissions; Allows access to all resources,Review necessity of administrative access; Replace wildcards with specific permissions; Restrict resource access to specific ARNs
+ROLE,AWSServiceRoleForResourceExplorer,LOW,0,1,0,,
+ROLE,AWSServiceRoleForSupport,LOW,0,1,0,,
+ROLE,AWSServiceRoleForTrustedAdvisor,LOW,0,1,0,,

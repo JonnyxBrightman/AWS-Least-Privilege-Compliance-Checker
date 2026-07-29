@@ -1,0 +1,136 @@
+{
+  "account_id": "123456789012",
+  "scan_timestamp": "2026-07-27T23:41:20.333525",
+  "summary": {
+    "total_entities": 5,
+    "users": 2,
+    "roles": 3,
+    "critical_risk": 0,
+    "high_risk": 0,
+    "medium_risk": 0,
+    "low_risk": 5,
+    "admin_policies_count": 0
+  },
+  "entities": [
+    {
+      "type": "USER",
+      "name": "grc-privilege-analyzer",
+      "arn": "arn:aws:iam::123456789012:user/grc-privilege-analyzer",
+      "create_date": "2026-07-28 02:54:39+00:00",
+      "attached_policies": [
+        {
+          "PolicyName": "GRCPrivilegeAnalyzerReadOnly",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/GRCPrivilegeAnalyzerReadOnly"
+        }
+      ],
+      "inline_policies": [],
+      "groups": [],
+      "risk_score": 0,
+      "findings": [],
+      "recommendations": [],
+      "risk_level": "LOW"
+    },
+    {
+      "type": "USER",
+      "name": "grc-test-overprivileged",
+      "arn": "arn:aws:iam::123456789012:user/grc-test-overprivileged",
+      "create_date": "2026-07-28 03:25:29+00:00",
+      "attached_policies": [],
+      "inline_policies": [],
+      "groups": [],
+      "risk_score": 0,
+      "findings": [],
+      "recommendations": [],
+      "risk_level": "LOW"
+    },
+    {
+      "type": "ROLE",
+      "name": "AWSServiceRoleForResourceExplorer",
+      "arn": "arn:aws:iam::123456789012:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+      "create_date": "2026-07-28 02:51:54+00:00",
+      "attached_policies": [
+        {
+          "PolicyName": "AWSResourceExplorerServiceRolePolicy",
+          "PolicyArn": "arn:aws:iam::aws:policy/aws-service-role/AWSResourceExplorerServiceRolePolicy"
+        }
+      ],
+      "inline_policies": [],
+      "trust_policy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "resource-explorer-2.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "risk_score": 0,
+      "findings": [],
+      "recommendations": [],
+      "risk_level": "LOW"
+    },
+    {
+      "type": "ROLE",
+      "name": "AWSServiceRoleForSupport",
+      "arn": "arn:aws:iam::123456789012:role/aws-service-role/support.amazonaws.com/AWSServiceRoleForSupport",
+      "create_date": "2026-07-28 02:40:15+00:00",
+      "attached_policies": [
+        {
+          "PolicyName": "AWSSupportServiceRolePolicy",
+          "PolicyArn": "arn:aws:iam::aws:policy/aws-service-role/AWSSupportServiceRolePolicy"
+        }
+      ],
+      "inline_policies": [],
+      "trust_policy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "support.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "risk_score": 0,
+      "findings": [],
+      "recommendations": [],
+      "risk_level": "LOW"
+    },
+    {
+      "type": "ROLE",
+      "name": "AWSServiceRoleForTrustedAdvisor",
+      "arn": "arn:aws:iam::123456789012:role/aws-service-role/trustedadvisor.amazonaws.com/AWSServiceRoleForTrustedAdvisor",
+      "create_date": "2026-07-28 02:40:15+00:00",
+      "attached_policies": [
+        {
+          "PolicyName": "AWSTrustedAdvisorServiceRolePolicy",
+          "PolicyArn": "arn:aws:iam::aws:policy/aws-service-role/AWSTrustedAdvisorServiceRolePolicy"
+        }
+      ],
+      "inline_policies": [],
+      "trust_policy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "trustedadvisor.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "risk_score": 0,
+      "findings": [],
+      "recommendations": [],
+      "risk_level": "LOW"
+    }
+  ],
+  "recommendations": [],
+  "executive_summary": "Privilege compliance assessment: 100.0% of entities follow least privilege principles. All entities demonstrate appropriate privilege levels."
+}

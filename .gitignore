@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+
+# VS Code / Windsurf
+.vscode/
+
+# AWS Credentials
+.aws/
+
+# Environment variables
+.env
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Python reports
+privilege_compliance_report_*.json
+privilege_compliance_summary_*.csv
+
+# Private account-specific evidence
+reports/baseline/
+reports/high-risk/
+reports/critical-risk/
+reports/remediated/

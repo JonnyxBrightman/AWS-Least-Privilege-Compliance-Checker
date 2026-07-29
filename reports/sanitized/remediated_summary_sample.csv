@@ -1,0 +1,6 @@
+Type,Name,Risk Level,Risk Score,Attached Policies,Inline Policies,Key Findings,Recommendations
+USER,grc-privilege-analyzer,LOW,0,1,0,,
+USER,grc-test-overprivileged,LOW,0,0,0,,
+ROLE,AWSServiceRoleForResourceExplorer,LOW,0,1,0,,
+ROLE,AWSServiceRoleForSupport,LOW,0,1,0,,
+ROLE,AWSServiceRoleForTrustedAdvisor,LOW,0,1,0,,

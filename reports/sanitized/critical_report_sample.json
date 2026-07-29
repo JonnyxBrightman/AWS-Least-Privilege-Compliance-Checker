@@ -1,0 +1,167 @@
+{
+  "account_id": "667195562963",
+  "scan_timestamp": "2026-07-27T23:34:09.281676",
+  "summary": {
+    "total_entities": 5,
+    "users": 2,
+    "roles": 3,
+    "critical_risk": 1,
+    "high_risk": 0,
+    "medium_risk": 0,
+    "low_risk": 4,
+    "admin_policies_count": 1
+  },
+  "entities": [
+    {
+      "type": "USER",
+      "name": "grc-privilege-analyzer",
+      "arn": "arn:aws:iam::667195562963:user/grc-privilege-analyzer",
+      "create_date": "2026-07-28 02:54:39+00:00",
+      "attached_policies": [
+        {
+          "PolicyName": "GRCPrivilegeAnalyzerReadOnly",
+          "PolicyArn": "arn:aws:iam::667195562963:policy/GRCPrivilegeAnalyzerReadOnly"
+        }
+      ],
+      "inline_policies": [],
+      "groups": [],
+      "risk_score": 0,
+      "findings": [],
+      "recommendations": [],
+      "risk_level": "LOW"
+    },
+    {
+      "type": "USER",
+      "name": "grc-test-overprivileged",
+      "arn": "arn:aws:iam::667195562963:user/grc-test-overprivileged",
+      "create_date": "2026-07-28 03:25:29+00:00",
+      "attached_policies": [
+        {
+          "PolicyName": "AdministratorAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+        }
+      ],
+      "inline_policies": [
+        {
+          "PolicyName": "GRC-Lab-Deliberate-Wildcard",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Sid": "DeliberatelyOverbroadLabPolicy",
+                "Effect": "Allow",
+                "Action": "*",
+                "Resource": "*"
+              }
+            ]
+          }
+        }
+      ],
+      "groups": [],
+      "risk_score": 95,
+      "findings": [
+        "Has administrative policy: AdministratorAccess",
+        "Contains wildcard permissions",
+        "Allows access to all resources"
+      ],
+      "recommendations": [
+        "Review necessity of administrative access",
+        "Replace wildcards with specific permissions",
+        "Restrict resource access to specific ARNs"
+      ],
+      "risk_level": "CRITICAL"
+    },
+    {
+      "type": "ROLE",
+      "name": "AWSServiceRoleForResourceExplorer",
+      "arn": "arn:aws:iam::667195562963:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+      "create_date": "2026-07-28 02:51:54+00:00",
+      "attached_policies": [
+        {
+          "PolicyName": "AWSResourceExplorerServiceRolePolicy",
+          "PolicyArn": "arn:aws:iam::aws:policy/aws-service-role/AWSResourceExplorerServiceRolePolicy"
+        }
+      ],
+      "inline_policies": [],
+      "trust_policy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "resource-explorer-2.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "risk_score": 0,
+      "findings": [],
+      "recommendations": [],
+      "risk_level": "LOW"
+    },
+    {
+      "type": "ROLE",
+      "name": "AWSServiceRoleForSupport",
+      "arn": "arn:aws:iam::667195562963:role/aws-service-role/support.amazonaws.com/AWSServiceRoleForSupport",
+      "create_date": "2026-07-28 02:40:15+00:00",
+      "attached_policies": [
+        {
+          "PolicyName": "AWSSupportServiceRolePolicy",
+          "PolicyArn": "arn:aws:iam::aws:policy/aws-service-role/AWSSupportServiceRolePolicy"
+        }
+      ],
+      "inline_policies": [],
+      "trust_policy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "support.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "risk_score": 0,
+      "findings": [],
+      "recommendations": [],
+      "risk_level": "LOW"
+    },
+    {
+      "type": "ROLE",
+      "name": "AWSServiceRoleForTrustedAdvisor",
+      "arn": "arn:aws:iam::667195562963:role/aws-service-role/trustedadvisor.amazonaws.com/AWSServiceRoleForTrustedAdvisor",
+      "create_date": "2026-07-28 02:40:15+00:00",
+      "attached_policies": [
+        {
+          "PolicyName": "AWSTrustedAdvisorServiceRolePolicy",
+          "PolicyArn": "arn:aws:iam::aws:policy/aws-service-role/AWSTrustedAdvisorServiceRolePolicy"
+        }
+      ],
+      "inline_policies": [],
+      "trust_policy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "trustedadvisor.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "risk_score": 0,
+      "findings": [],
+      "recommendations": [],
+      "risk_level": "LOW"
+    }
+  ],
+  "recommendations": [
+    "URGENT: Review 1 entities with critical privilege violations",
+    "Audit 1 administrative policy assignments"
+  ],
+  "executive_summary": "Privilege compliance assessment: 80.0% of entities follow least privilege principles. 1 entities have critical privilege violations requiring immediate review."
+}
