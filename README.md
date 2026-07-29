@@ -23,7 +23,7 @@ The project is mapped to SOC 2 CC6.3 and NIST SP 800-53 AC-6, AC-6(1), and AC-6(
 - AWS CLI
 - JSON
 - CSV
-- Windsurf IDE
+- Devin Desktop / Windsurf IDE
 
 ## Compliance Mapping
 
